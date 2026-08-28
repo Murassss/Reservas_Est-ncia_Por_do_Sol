@@ -1,3 +1,5 @@
+from extencoes import db
+
 class Reserva(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     nome_cliente = db.Column(db.String(100), nullable=False)
